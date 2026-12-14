@@ -1,0 +1,48 @@
+{
+  "surplus": [
+    {
+      "_id": "Muffin",
+      "days": 30,
+      "baked": 1211,
+      "sold": 793,
+      "left": 418,
+      "leftPct": 34.52
+    },
+    {
+      "_id": "Loaf",
+      "days": 30,
+      "baked": 1253,
+      "sold": 1053,
+      "left": 200,
+      "leftPct": 15.96
+    },
+    {
+      "_id": "Bun",
+      "days": 30,
+      "baked": 1231,
+      "sold": 1185,
+      "left": 46,
+      "leftPct": 3.74
+    }
+  ],
+  "availability": [
+    {
+      "_id": "Bun",
+      "days": 30,
+      "empty": 21,
+      "emptyPct": 70
+    },
+    {
+      "_id": "Loaf",
+      "days": 30,
+      "empty": 9,
+      "emptyPct": 30
+    },
+    {
+      "_id": "Muffin",
+      "days": 30,
+      "empty": 2,
+      "emptyPct": 6.67
+    }
+  ]
+}

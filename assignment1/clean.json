@@ -1,0 +1,812 @@
+[
+  {
+    "key": "L1",
+    "day": "2026-09-01",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 91
+    }
+  },
+  {
+    "key": "L2",
+    "day": "2026-09-01",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 45
+    }
+  },
+  {
+    "key": "L3",
+    "day": "2026-09-01",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 70
+    }
+  },
+  {
+    "key": "L4",
+    "day": "2026-09-02",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 65
+    }
+  },
+  {
+    "key": "L5",
+    "day": "2026-09-02",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 53
+    }
+  },
+  {
+    "key": "L6",
+    "day": "2026-09-02",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 62
+    }
+  },
+  {
+    "key": "L7",
+    "day": "2026-09-03",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 99
+    }
+  },
+  {
+    "key": "L8",
+    "day": "2026-09-03",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 18
+    }
+  },
+  {
+    "key": "L9",
+    "day": "2026-09-03",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 64
+    }
+  },
+  {
+    "key": "L10",
+    "day": "2026-09-04",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 113
+    }
+  },
+  {
+    "key": "L11",
+    "day": "2026-09-04",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 42
+    }
+  },
+  {
+    "key": "L12",
+    "day": "2026-09-04",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 74
+    }
+  },
+  {
+    "key": "L13",
+    "day": "2026-09-05",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 92
+    }
+  },
+  {
+    "key": "L14",
+    "day": "2026-09-05",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 46
+    }
+  },
+  {
+    "key": "L15",
+    "day": "2026-09-05",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 92
+    }
+  },
+  {
+    "key": "L16",
+    "day": "2026-09-06",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 105
+    }
+  },
+  {
+    "key": "L17",
+    "day": "2026-09-06",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 53
+    }
+  },
+  {
+    "key": "L18",
+    "day": "2026-09-06",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 19
+    }
+  },
+  {
+    "key": "L19",
+    "day": "2026-09-07",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 21
+    }
+  },
+  {
+    "key": "L20",
+    "day": "2026-09-07",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 52
+    }
+  },
+  {
+    "key": "L21",
+    "day": "2026-09-07",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 83
+    }
+  },
+  {
+    "key": "L22",
+    "day": "2026-09-08",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 51
+    }
+  },
+  {
+    "key": "L23",
+    "day": "2026-09-08",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 98
+    }
+  },
+  {
+    "key": "L24",
+    "day": "2026-09-08",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 18
+    }
+  },
+  {
+    "key": "L25",
+    "day": "2026-09-09",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 78
+    }
+  },
+  {
+    "key": "L26",
+    "day": "2026-09-09",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 107
+    }
+  },
+  {
+    "key": "L27",
+    "day": "2026-09-09",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 61
+    }
+  },
+  {
+    "key": "L28",
+    "day": "2026-09-10",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 19
+    }
+  },
+  {
+    "key": "L29",
+    "day": "2026-09-10",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 97
+    }
+  },
+  {
+    "key": "L30",
+    "day": "2026-09-10",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 74
+    }
+  },
+  {
+    "key": "L31",
+    "day": "2026-09-11",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 110
+    }
+  },
+  {
+    "key": "L32",
+    "day": "2026-09-11",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 79
+    }
+  },
+  {
+    "key": "L33",
+    "day": "2026-09-11",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 108
+    }
+  },
+  {
+    "key": "L34",
+    "day": "2026-09-12",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 32
+    }
+  },
+  {
+    "key": "L35",
+    "day": "2026-09-12",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 92
+    }
+  },
+  {
+    "key": "L36",
+    "day": "2026-09-12",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 41
+    }
+  },
+  {
+    "key": "L37",
+    "day": "2026-09-13",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 108
+    }
+  },
+  {
+    "key": "L38",
+    "day": "2026-09-13",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 34
+    }
+  },
+  {
+    "key": "L39",
+    "day": "2026-09-13",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 87
+    }
+  },
+  {
+    "key": "L40",
+    "day": "2026-09-14",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 38
+    }
+  },
+  {
+    "key": "L41",
+    "day": "2026-09-14",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 93
+    }
+  },
+  {
+    "key": "L42",
+    "day": "2026-09-14",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 82
+    }
+  },
+  {
+    "key": "L43",
+    "day": "2026-09-15",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 15
+    }
+  },
+  {
+    "key": "L44",
+    "day": "2026-09-15",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 68
+    }
+  },
+  {
+    "key": "L45",
+    "day": "2026-09-15",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 86
+    }
+  },
+  {
+    "key": "L46",
+    "day": "2026-09-16",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 107
+    }
+  },
+  {
+    "key": "L47",
+    "day": "2026-09-16",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 85
+    }
+  },
+  {
+    "key": "L48",
+    "day": "2026-09-16",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 71
+    }
+  },
+  {
+    "key": "L49",
+    "day": "2026-09-17",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 90
+    }
+  },
+  {
+    "key": "L50",
+    "day": "2026-09-17",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 71
+    }
+  },
+  {
+    "key": "L51",
+    "day": "2026-09-17",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 49
+    }
+  },
+  {
+    "key": "L52",
+    "day": "2026-09-18",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 92
+    }
+  },
+  {
+    "key": "L53",
+    "day": "2026-09-18",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 56
+    }
+  },
+  {
+    "key": "L54",
+    "day": "2026-09-18",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 25
+    }
+  },
+  {
+    "key": "L55",
+    "day": "2026-09-19",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 60
+    }
+  },
+  {
+    "key": "L56",
+    "day": "2026-09-19",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 35
+    }
+  },
+  {
+    "key": "L57",
+    "day": "2026-09-19",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 32
+    }
+  },
+  {
+    "key": "L58",
+    "day": "2026-09-20",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 47
+    }
+  },
+  {
+    "key": "L59",
+    "day": "2026-09-20",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 82
+    }
+  },
+  {
+    "key": "L60",
+    "day": "2026-09-20",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 91
+    }
+  },
+  {
+    "key": "L61",
+    "day": "2026-09-21",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 19
+    }
+  },
+  {
+    "key": "L62",
+    "day": "2026-09-21",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 44
+    }
+  },
+  {
+    "key": "L63",
+    "day": "2026-09-21",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 82
+    }
+  },
+  {
+    "key": "L64",
+    "day": "2026-09-22",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 90
+    }
+  },
+  {
+    "key": "L65",
+    "day": "2026-09-22",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 38
+    }
+  },
+  {
+    "key": "L66",
+    "day": "2026-09-22",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 77
+    }
+  },
+  {
+    "key": "L67",
+    "day": "2026-09-23",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 93
+    }
+  },
+  {
+    "key": "L68",
+    "day": "2026-09-23",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 48
+    }
+  },
+  {
+    "key": "L69",
+    "day": "2026-09-23",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 63
+    }
+  },
+  {
+    "key": "L70",
+    "day": "2026-09-24",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 33
+    }
+  },
+  {
+    "key": "L71",
+    "day": "2026-09-24",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 98
+    }
+  },
+  {
+    "key": "L72",
+    "day": "2026-09-24",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 48
+    }
+  },
+  {
+    "key": "L73",
+    "day": "2026-09-25",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 99
+    }
+  },
+  {
+    "key": "L74",
+    "day": "2026-09-25",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 39
+    }
+  },
+  {
+    "key": "L75",
+    "day": "2026-09-25",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 68
+    }
+  },
+  {
+    "key": "L76",
+    "day": "2026-09-26",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 41
+    }
+  },
+  {
+    "key": "L77",
+    "day": "2026-09-26",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 37
+    }
+  },
+  {
+    "key": "L78",
+    "day": "2026-09-26",
+    "equipment": "E3",
+    "slot": "PM",
+    "usage": {
+      "minutes": 26
+    }
+  },
+  {
+    "key": "L79",
+    "day": "2026-09-27",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 38
+    }
+  },
+  {
+    "key": "L80",
+    "day": "2026-09-27",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 85
+    }
+  },
+  {
+    "key": "L81",
+    "day": "2026-09-27",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 68
+    }
+  },
+  {
+    "key": "L82",
+    "day": "2026-09-28",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 57
+    }
+  },
+  {
+    "key": "L83",
+    "day": "2026-09-28",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 27
+    }
+  },
+  {
+    "key": "L84",
+    "day": "2026-09-28",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 47
+    }
+  },
+  {
+    "key": "L85",
+    "day": "2026-09-29",
+    "equipment": "E1",
+    "slot": "PM",
+    "usage": {
+      "minutes": 15
+    }
+  },
+  {
+    "key": "L86",
+    "day": "2026-09-29",
+    "equipment": "E2",
+    "slot": "AM",
+    "usage": {
+      "minutes": 58
+    }
+  },
+  {
+    "key": "L87",
+    "day": "2026-09-29",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 18
+    }
+  },
+  {
+    "key": "L88",
+    "day": "2026-09-30",
+    "equipment": "E1",
+    "slot": "AM",
+    "usage": {
+      "minutes": 54
+    }
+  },
+  {
+    "key": "L89",
+    "day": "2026-09-30",
+    "equipment": "E2",
+    "slot": "PM",
+    "usage": {
+      "minutes": 91
+    }
+  },
+  {
+    "key": "L90",
+    "day": "2026-09-30",
+    "equipment": "E3",
+    "slot": "AM",
+    "usage": {
+      "minutes": 78
+    }
+  }
+]

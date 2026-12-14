@@ -1,0 +1,47 @@
+{
+  "longAM": [
+    {
+      "key": "L33",
+      "equipment": "E3",
+      "usage": {
+        "minutes": 108
+      }
+    },
+    {
+      "key": "L37",
+      "equipment": "E1",
+      "usage": {
+        "minutes": 108
+      }
+    },
+    {
+      "key": "L46",
+      "equipment": "E1",
+      "usage": {
+        "minutes": 107
+      }
+    }
+  ],
+  "countAM": [
+    {
+      "n": 14
+    }
+  ],
+  "use": [
+    {
+      "_id": "Camera",
+      "loans": 30,
+      "minutes": 1972
+    },
+    {
+      "_id": "Tripod",
+      "loans": 30,
+      "minutes": 1871
+    },
+    {
+      "_id": "Recorder",
+      "loans": 30,
+      "minutes": 1864
+    }
+  ]
+}

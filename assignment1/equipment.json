@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "E1",
+    "kind": "Camera"
+  },
+  {
+    "_id": "E2",
+    "kind": "Tripod"
+  },
+  {
+    "_id": "E3",
+    "kind": "Recorder"
+  }
+]

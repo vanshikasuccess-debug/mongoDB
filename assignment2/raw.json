@@ -1,0 +1,722 @@
+[
+  {
+    "key": "2026-09-01/Bun",
+    "day": "2026-09-01",
+    "product": "Bun",
+    "baked": 37,
+    "sold": 37,
+    "price": 30
+  },
+  {
+    "key": "2026-09-01/Muffin",
+    "day": "2026-09-01",
+    "product": "Muffin",
+    "baked": 38,
+    "sold": 37,
+    "price": 60
+  },
+  {
+    "key": "2026-09-01/Loaf",
+    "day": "2026-09-01",
+    "product": "Loaf",
+    "baked": 45,
+    "sold": 37,
+    "price": 80
+  },
+  {
+    "key": "2026-09-02/Bun",
+    "day": "2026-09-02",
+    "product": "Bun",
+    "baked": 31,
+    "sold": 31,
+    "price": 30
+  },
+  {
+    "key": "2026-09-02/Muffin",
+    "day": "2026-09-02",
+    "product": "Muffin",
+    "baked": 41,
+    "sold": 26,
+    "price": 60
+  },
+  {
+    "key": "2026-09-02/Loaf",
+    "day": "2026-09-02",
+    "product": "Loaf",
+    "baked": 48,
+    "sold": 35,
+    "price": 80
+  },
+  {
+    "key": "2026-09-03/Bun",
+    "day": "2026-09-03",
+    "product": "Bun",
+    "baked": 35,
+    "sold": 35,
+    "price": 30
+  },
+  {
+    "key": "2026-09-03/Muffin",
+    "day": "2026-09-03",
+    "product": "Muffin",
+    "baked": 50,
+    "sold": 26,
+    "price": 60
+  },
+  {
+    "key": "2026-09-03/Loaf",
+    "day": "2026-09-03",
+    "product": "Loaf",
+    "baked": 48,
+    "sold": 28,
+    "price": 80
+  },
+  {
+    "key": "2026-09-04/Bun",
+    "day": "2026-09-04",
+    "product": "Bun",
+    "baked": 37,
+    "sold": 36,
+    "price": 30
+  },
+  {
+    "key": "2026-09-04/Muffin",
+    "day": "2026-09-04",
+    "product": "Muffin",
+    "baked": 35,
+    "sold": 33,
+    "price": 60
+  },
+  {
+    "key": "2026-09-04/Loaf",
+    "day": "2026-09-04",
+    "product": "Loaf",
+    "baked": 44,
+    "sold": 33,
+    "price": 80
+  },
+  {
+    "key": "2026-09-05/Bun",
+    "day": "2026-09-05",
+    "product": "Bun",
+    "baked": 47,
+    "sold": 43,
+    "price": 30
+  },
+  {
+    "key": "2026-09-05/Muffin",
+    "day": "2026-09-05",
+    "product": "Muffin",
+    "baked": 46,
+    "sold": 20,
+    "price": 60
+  },
+  {
+    "key": "2026-09-05/Loaf",
+    "day": "2026-09-05",
+    "product": "Loaf",
+    "baked": 50,
+    "sold": 36,
+    "price": 80
+  },
+  {
+    "key": "2026-09-06/Bun",
+    "day": "2026-09-06",
+    "product": "Bun",
+    "baked": 35,
+    "sold": 35,
+    "price": 30
+  },
+  {
+    "key": "2026-09-06/Muffin",
+    "day": "2026-09-06",
+    "product": "Muffin",
+    "baked": 45,
+    "sold": 20,
+    "price": 60
+  },
+  {
+    "key": "2026-09-06/Loaf",
+    "day": "2026-09-06",
+    "product": "Loaf",
+    "baked": 42,
+    "sold": 42,
+    "price": 80
+  },
+  {
+    "key": "2026-09-07/Bun",
+    "day": "2026-09-07",
+    "product": "Bun",
+    "baked": 38,
+    "sold": 38,
+    "price": 30
+  },
+  {
+    "key": "2026-09-07/Muffin",
+    "day": "2026-09-07",
+    "product": "Muffin",
+    "baked": 33,
+    "sold": 30,
+    "price": 60
+  },
+  {
+    "key": "2026-09-07/Loaf",
+    "day": "2026-09-07",
+    "product": "Loaf",
+    "baked": 49,
+    "sold": 28,
+    "price": 80
+  },
+  {
+    "key": "2026-09-08/Bun",
+    "day": "2026-09-08",
+    "product": "Bun",
+    "baked": 43,
+    "sold": 43,
+    "price": 30
+  },
+  {
+    "key": "2026-09-08/Muffin",
+    "day": "2026-09-08",
+    "product": "Muffin",
+    "baked": 38,
+    "sold": 33,
+    "price": 60
+  },
+  {
+    "key": "2026-09-08/Loaf",
+    "day": "2026-09-08",
+    "product": "Loaf",
+    "baked": 42,
+    "sold": 41,
+    "price": 80
+  },
+  {
+    "key": "2026-09-09/Bun",
+    "day": "2026-09-09",
+    "product": "Bun",
+    "baked": 47,
+    "sold": 47,
+    "price": 30
+  },
+  {
+    "key": "2026-09-09/Muffin",
+    "day": "2026-09-09",
+    "product": "Muffin",
+    "baked": 40,
+    "sold": 21,
+    "price": 60
+  },
+  {
+    "key": "2026-09-09/Loaf",
+    "day": "2026-09-09",
+    "product": "Loaf",
+    "baked": 42,
+    "sold": 34,
+    "price": 80
+  },
+  {
+    "key": "2026-09-10/Bun",
+    "day": "2026-09-10",
+    "product": "Bun",
+    "baked": 38,
+    "sold": 38,
+    "price": 30
+  },
+  {
+    "key": "2026-09-10/Muffin",
+    "day": "2026-09-10",
+    "product": "Muffin",
+    "baked": 38,
+    "sold": 29,
+    "price": 60
+  },
+  {
+    "key": "2026-09-10/Loaf",
+    "day": "2026-09-10",
+    "product": "Loaf",
+    "baked": 31,
+    "sold": 31,
+    "price": 80
+  },
+  {
+    "key": "2026-09-11/Bun",
+    "day": "2026-09-11",
+    "product": "Bun",
+    "baked": 31,
+    "sold": 31,
+    "price": 30
+  },
+  {
+    "key": "2026-09-11/Muffin",
+    "day": "2026-09-11",
+    "product": "Muffin",
+    "baked": 45,
+    "sold": 21,
+    "price": 60
+  },
+  {
+    "key": "2026-09-11/Loaf",
+    "day": "2026-09-11",
+    "product": "Loaf",
+    "baked": 32,
+    "sold": 32,
+    "price": 80
+  },
+  {
+    "key": "2026-09-12/Bun",
+    "day": "2026-09-12",
+    "product": "Bun",
+    "baked": 48,
+    "sold": 48,
+    "price": 30
+  },
+  {
+    "key": "2026-09-12/Muffin",
+    "day": "2026-09-12",
+    "product": "Muffin",
+    "baked": 50,
+    "sold": 27,
+    "price": 60
+  },
+  {
+    "key": "2026-09-12/Loaf",
+    "day": "2026-09-12",
+    "product": "Loaf",
+    "baked": 48,
+    "sold": 44,
+    "price": 80
+  },
+  {
+    "key": "2026-09-13/Bun",
+    "day": "2026-09-13",
+    "product": "Bun",
+    "baked": 50,
+    "sold": 50,
+    "price": 30
+  },
+  {
+    "key": "2026-09-13/Muffin",
+    "day": "2026-09-13",
+    "product": "Muffin",
+    "baked": 46,
+    "sold": 18,
+    "price": 60
+  },
+  {
+    "key": "2026-09-13/Loaf",
+    "day": "2026-09-13",
+    "product": "Loaf",
+    "baked": 45,
+    "sold": 44,
+    "price": 80
+  },
+  {
+    "key": "2026-09-14/Bun",
+    "day": "2026-09-14",
+    "product": "Bun",
+    "baked": 41,
+    "sold": 41,
+    "price": 30
+  },
+  {
+    "key": "2026-09-14/Muffin",
+    "day": "2026-09-14",
+    "product": "Muffin",
+    "baked": 49,
+    "sold": 18,
+    "price": 60
+  },
+  {
+    "key": "2026-09-14/Loaf",
+    "day": "2026-09-14",
+    "product": "Loaf",
+    "baked": 37,
+    "sold": 37,
+    "price": 80
+  },
+  {
+    "key": "2026-09-15/Bun",
+    "day": "2026-09-15",
+    "product": "Bun",
+    "baked": 35,
+    "sold": 35,
+    "price": 30
+  },
+  {
+    "key": "2026-09-15/Muffin",
+    "day": "2026-09-15",
+    "product": "Muffin",
+    "baked": 32,
+    "sold": 32,
+    "price": 60
+  },
+  {
+    "key": "2026-09-15/Loaf",
+    "day": "2026-09-15",
+    "product": "Loaf",
+    "baked": 46,
+    "sold": 26,
+    "price": 80
+  },
+  {
+    "key": "2026-09-16/Bun",
+    "day": "2026-09-16",
+    "product": "Bun",
+    "baked": 49,
+    "sold": 42,
+    "price": 30
+  },
+  {
+    "key": "2026-09-16/Muffin",
+    "day": "2026-09-16",
+    "product": "Muffin",
+    "baked": 40,
+    "sold": 19,
+    "price": 60
+  },
+  {
+    "key": "2026-09-16/Loaf",
+    "day": "2026-09-16",
+    "product": "Loaf",
+    "baked": 36,
+    "sold": 36,
+    "price": 80
+  },
+  {
+    "key": "2026-09-17/Bun",
+    "day": "2026-09-17",
+    "product": "Bun",
+    "baked": 31,
+    "sold": 31,
+    "price": 30
+  },
+  {
+    "key": "2026-09-17/Muffin",
+    "day": "2026-09-17",
+    "product": "Muffin",
+    "baked": 40,
+    "sold": 20,
+    "price": 60
+  },
+  {
+    "key": "2026-09-17/Loaf",
+    "day": "2026-09-17",
+    "product": "Loaf",
+    "baked": 43,
+    "sold": 40,
+    "price": 80
+  },
+  {
+    "key": "2026-09-18/Bun",
+    "day": "2026-09-18",
+    "product": "Bun",
+    "baked": 41,
+    "sold": 34,
+    "price": 30
+  },
+  {
+    "key": "2026-09-18/Muffin",
+    "day": "2026-09-18",
+    "product": "Muffin",
+    "baked": 46,
+    "sold": 31,
+    "price": 60
+  },
+  {
+    "key": "2026-09-18/Loaf",
+    "day": "2026-09-18",
+    "product": "Loaf",
+    "baked": 49,
+    "sold": 38,
+    "price": 80
+  },
+  {
+    "key": "2026-09-19/Bun",
+    "day": "2026-09-19",
+    "product": "Bun",
+    "baked": 47,
+    "sold": 47,
+    "price": 30
+  },
+  {
+    "key": "2026-09-19/Muffin",
+    "day": "2026-09-19",
+    "product": "Muffin",
+    "baked": 40,
+    "sold": 28,
+    "price": 60
+  },
+  {
+    "key": "2026-09-19/Loaf",
+    "day": "2026-09-19",
+    "product": "Loaf",
+    "baked": 38,
+    "sold": 38,
+    "price": 80
+  },
+  {
+    "key": "2026-09-20/Bun",
+    "day": "2026-09-20",
+    "product": "Bun",
+    "baked": 42,
+    "sold": 42,
+    "price": 30
+  },
+  {
+    "key": "2026-09-20/Muffin",
+    "day": "2026-09-20",
+    "product": "Muffin",
+    "baked": 41,
+    "sold": 32,
+    "price": 60
+  },
+  {
+    "key": "2026-09-20/Loaf",
+    "day": "2026-09-20",
+    "product": "Loaf",
+    "baked": 41,
+    "sold": 37,
+    "price": 80
+  },
+  {
+    "key": "2026-09-21/Bun",
+    "day": "2026-09-21",
+    "product": "Bun",
+    "baked": 35,
+    "sold": 35,
+    "price": 30
+  },
+  {
+    "key": "2026-09-21/Muffin",
+    "day": "2026-09-21",
+    "product": "Muffin",
+    "baked": 33,
+    "sold": 20,
+    "price": 60
+  },
+  {
+    "key": "2026-09-21/Loaf",
+    "day": "2026-09-21",
+    "product": "Loaf",
+    "baked": 39,
+    "sold": 35,
+    "price": 80
+  },
+  {
+    "key": "2026-09-22/Bun",
+    "day": "2026-09-22",
+    "product": "Bun",
+    "baked": 33,
+    "sold": 33,
+    "price": 30
+  },
+  {
+    "key": "2026-09-22/Muffin",
+    "day": "2026-09-22",
+    "product": "Muffin",
+    "baked": 48,
+    "sold": 18,
+    "price": 60
+  },
+  {
+    "key": "2026-09-22/Loaf",
+    "day": "2026-09-22",
+    "product": "Loaf",
+    "baked": 34,
+    "sold": 34,
+    "price": 80
+  },
+  {
+    "key": "2026-09-23/Bun",
+    "day": "2026-09-23",
+    "product": "Bun",
+    "baked": 47,
+    "sold": 47,
+    "price": 30
+  },
+  {
+    "key": "2026-09-23/Muffin",
+    "day": "2026-09-23",
+    "product": "Muffin",
+    "baked": 31,
+    "sold": 21,
+    "price": 60
+  },
+  {
+    "key": "2026-09-23/Loaf",
+    "day": "2026-09-23",
+    "product": "Loaf",
+    "baked": 42,
+    "sold": 39,
+    "price": 80
+  },
+  {
+    "key": "2026-09-24/Bun",
+    "day": "2026-09-24",
+    "product": "Bun",
+    "baked": 49,
+    "sold": 49,
+    "price": 30
+  },
+  {
+    "key": "2026-09-24/Muffin",
+    "day": "2026-09-24",
+    "product": "Muffin",
+    "baked": 33,
+    "sold": 30,
+    "price": 60
+  },
+  {
+    "key": "2026-09-24/Loaf",
+    "day": "2026-09-24",
+    "product": "Loaf",
+    "baked": 44,
+    "sold": 33,
+    "price": 80
+  },
+  {
+    "key": "2026-09-25/Bun",
+    "day": "2026-09-25",
+    "product": "Bun",
+    "baked": 47,
+    "sold": 40,
+    "price": 30
+  },
+  {
+    "key": "2026-09-25/Muffin",
+    "day": "2026-09-25",
+    "product": "Muffin",
+    "baked": 33,
+    "sold": 33,
+    "price": 60
+  },
+  {
+    "key": "2026-09-25/Loaf",
+    "day": "2026-09-25",
+    "product": "Loaf",
+    "baked": 40,
+    "sold": 32,
+    "price": 80
+  },
+  {
+    "key": "2026-09-26/Bun",
+    "day": "2026-09-26",
+    "product": "Bun",
+    "baked": 48,
+    "sold": 42,
+    "price": 30
+  },
+  {
+    "key": "2026-09-26/Muffin",
+    "day": "2026-09-26",
+    "product": "Muffin",
+    "baked": 37,
+    "sold": 34,
+    "price": 60
+  },
+  {
+    "key": "2026-09-26/Loaf",
+    "day": "2026-09-26",
+    "product": "Loaf",
+    "baked": 46,
+    "sold": 26,
+    "price": 80
+  },
+  {
+    "key": "2026-09-27/Bun",
+    "day": "2026-09-27",
+    "product": "Bun",
+    "baked": 31,
+    "sold": 31,
+    "price": 30
+  },
+  {
+    "key": "2026-09-27/Muffin",
+    "day": "2026-09-27",
+    "product": "Muffin",
+    "baked": 39,
+    "sold": 21,
+    "price": 60
+  },
+  {
+    "key": "2026-09-27/Loaf",
+    "day": "2026-09-27",
+    "product": "Loaf",
+    "baked": 44,
+    "sold": 44,
+    "price": 80
+  },
+  {
+    "key": "2026-09-28/Bun",
+    "day": "2026-09-28",
+    "product": "Bun",
+    "baked": 49,
+    "sold": 41,
+    "price": 30
+  },
+  {
+    "key": "2026-09-28/Muffin",
+    "day": "2026-09-28",
+    "product": "Muffin",
+    "baked": 43,
+    "sold": 35,
+    "price": 60
+  },
+  {
+    "key": "2026-09-28/Loaf",
+    "day": "2026-09-28",
+    "product": "Loaf",
+    "baked": 37,
+    "sold": 28,
+    "price": 80
+  },
+  {
+    "key": "2026-09-29/Bun",
+    "day": "2026-09-29",
+    "product": "Bun",
+    "baked": 45,
+    "sold": 43,
+    "price": 30
+  },
+  {
+    "key": "2026-09-29/Muffin",
+    "day": "2026-09-29",
+    "product": "Muffin",
+    "baked": 36,
+    "sold": 25,
+    "price": 60
+  },
+  {
+    "key": "2026-09-29/Loaf",
+    "day": "2026-09-29",
+    "product": "Loaf",
+    "baked": 35,
+    "sold": 29,
+    "price": 80
+  },
+  {
+    "key": "2026-09-30/Bun",
+    "day": "2026-09-30",
+    "product": "Bun",
+    "baked": 44,
+    "sold": 40,
+    "price": 30
+  },
+  {
+    "key": "2026-09-30/Muffin",
+    "day": "2026-09-30",
+    "product": "Muffin",
+    "baked": 45,
+    "sold": 35,
+    "price": 60
+  },
+  {
+    "key": "2026-09-30/Loaf",
+    "day": "2026-09-30",
+    "product": "Loaf",
+    "baked": 36,
+    "sold": 36,
+    "price": 80
+  }
+]
