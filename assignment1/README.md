@@ -58,3 +58,12 @@ The lookup matches asset tags. Unwind turns each single match into a document be
 The join preserves 90 loans and 5,707 minutes. Cameras occupied 101 more minutes than tripods with equal checkout counts. Check camera turnaround between bookings first. Fixed daily counts and missing waitlist data prevent any inference about unmet demand or the need to buy equipment.
 
 AI disclosure: ChatGPT assisted with synthetic data generation, MongoDB scripts, validation, analysis and writing.
+
+## Query screenshots
+
+Browser-rendered reports from the Atlas aggregation results. Each capture shows the relevant part of the pipeline alongside its output.
+
+![Morning loan filter and count](screenshots/longAM.png)
+
+![Equipment lookup and duration totals](screenshots/use.png)
+

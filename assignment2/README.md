@@ -55,3 +55,12 @@ Buns finished with zero stock on 12 more days than loaves. Log the time of the l
 The 90 source rows give 3,695 baked minus 3,031 sold = 664 left. Product totals agree. The second query covers the same 90 product-days and finds 32 with no units left. Multiple products may sell through on the same date. Both recommendations are simulation exercises.
 
 AI disclosure: ChatGPT assisted with synthetic data generation, MongoDB scripts, validation, analysis and writing.
+
+## Query screenshots
+
+Browser-rendered reports from the Atlas aggregation results. Each capture shows the relevant part of the pipeline alongside its output.
+
+![Product surplus](screenshots/surplus.png)
+
+![Full sell-through rates](screenshots/availability.png)
+
